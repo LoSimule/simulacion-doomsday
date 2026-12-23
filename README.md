@@ -6,7 +6,7 @@ Simulación en Python de dos Tierras que caen una hacia la otra y del empujón q
 
 > ⚠️ Contiene spoilers del plan de la película.
 
-🎬 **Video:** [PENDIENTE: enlace de YouTube]
+🎬 **Video:** https://youtu.be/hC2wuv3LseE
 
 ## Resultado
 
